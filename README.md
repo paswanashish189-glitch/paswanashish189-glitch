@@ -1,6 +1,6 @@
 ### Hi, I'm Ashish 👋
-🚀 Frontend Developer | React.js | C++ 
-🎯 2nd Year Student | Seeking Frontend Internship
+🚀 Developer | React.js | C++ 
+🎯 B.tech Student | Seeking Frontend Internship
 💻 Skills: React, JavaScript, C, C++, Tailwind CSS
 
 - 🌱 Currently learning DSA
